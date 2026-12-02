@@ -52,55 +52,10 @@ Atualmente cursando **Engenharia de Software** na Unicesumar, e usando cada proj
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:2B4C7E,100:0D1B2A&height=3&width=100%"/>
 
-## Projetos em destaque
-
-<table>
-<tr>
-<td width="50%">
-
-### 🌐 [meuportfolio](https://github.com/CarlosEdu5/meuportfolio)
-Portfólio pessoal desenvolvido para centralizar apresentação profissional e projetos.
-
-`HTML` `CSS`
-
-</td>
-<td width="50%">
-
-### 🔐 [login](https://github.com/CarlosEdu5/login)
-Tela de autenticação com validação de campos e feedback visual ao usuário.
-
-`HTML` `CSS`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🧮 [imc](https://github.com/CarlosEdu5/imc)
-Calculadora de IMC interativa, com cálculo dinâmico a partir dos dados informados.
-
-`JavaScript` `HTML` `CSS`
-
-</td>
-<td width="50%">
-
-### ✨ Próximo projeto
-Vaga reservada para o próximo projeto — Spoiler: algo consumindo uma API pública.
-
-`Em construção`
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2B4C7E,100:0D1B2A&height=3&width=100%"/>
-
 ## Roadmap profissional
 
 ```
-✅ Fundamentos de HTML, CSS e JavaScript
+✅ Fundamentos de HTML, CSS, JavaScript e C
 ✅ Controle de versão com Git e GitHub
 🔄 Aprofundando React
 🔲 TypeScript
