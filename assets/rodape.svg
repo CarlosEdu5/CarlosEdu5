@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 220" width="1280" height="220" role="img" aria-labelledby="t">
+<title id="t">Obrigado pela visita. Agora é seguro fechar esta aba.</title>
+<style>
+  text { font-family: Tahoma, 'Segoe UI', Verdana, 'DejaVu Sans', sans-serif; }
+  .msg { opacity: 0; animation: liga 1.2s ease-out .3s forwards; }
+  @keyframes liga { to { opacity: 1; } }
+  @media (prefers-reduced-motion: reduce) { .msg { animation: none; opacity: 1; } }
+</style>
+<rect width="1280" height="220" rx="12" fill="#000"/>
+<g class="msg" text-anchor="middle">
+  <text x="640" y="104" font-size="38" font-weight="700" fill="#F0A33A">Agora é seguro fechar esta aba.</text>
+  <text x="640" y="146" font-size="17" fill="#B8B8B8">Obrigado pela visita. Volte sempre, a colina continua aqui.</text>
+</g>
+</svg>
