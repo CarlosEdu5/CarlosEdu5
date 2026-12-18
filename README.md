@@ -56,17 +56,6 @@ C:\> perfil.exe --info
   <img alt="Node.js" src="https://img.shields.io/badge/Node.js-ECE9D8?style=flat-square&logo=node.js&logoColor=3C9B3A">
 </p>
 
-## 🔄 Atualizações instaladas
-
-```text
-[■■■■■■■■■■] 100%  Fundamentos de HTML, CSS, JavaScript e C
-[■■■■■■■■■■] 100%  Git e GitHub
-[■■■■■■■■■□]  90%  Site da Cantus Faber (quase no ar)
-[■■■■■■□□□□]  60%  React
-[■■□□□□□□□□]  20%  TypeScript
-[□□□□□□□□□□]   0%  Primeiro estágio  ← aceito convites :)
-```
-
 ## 📡 Conexões de rede
 
 Quer um site, trocar uma ideia ou me chamar para um projeto? É só chamar:
